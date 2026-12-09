@@ -14,4 +14,7 @@
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/Hypexgene"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Hypexgene" /></a></p><br><br>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=hypexgene&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="hypexgene" /></p>
+<p align="left">
+  <img src="github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hypexgene&theme=github_dark" alt="Top Languages" />
+</p>
+
