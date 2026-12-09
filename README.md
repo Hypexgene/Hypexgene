@@ -2,7 +2,7 @@
 
 🚀 Software Developer | Building cool things with code
 
-#### 🛠️ Languages & Tools
+#### 🛠️ Languages & Tools:
 ![C](https://shields.io)
 ![Shell Script](https://shields.io)
 ![Python](https://shields.io)
