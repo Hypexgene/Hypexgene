@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Hypexgene</h1>
 <h3 align="center">I am an enthusiastic and a highly motivated systems Developer.🚀 Software Developer | Building cool things with code</h3>
 
-<p align="left"> <a href="https://twitter.com/hypexgene" target="blank"><img src="https://img.shields.io/twitter/follow/hypexgene?logo=twitter&style=for-the-badge" alt="hypexgene" /></a> </p>
+<p align="left"> <a href="https://twitter.com/hypexgenee" target="blank"><img src="https://img.shields.io/twitter/follow/hypexgene?logo=twitter&style=for-the-badge" alt="hypexgene" /></a> </p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
